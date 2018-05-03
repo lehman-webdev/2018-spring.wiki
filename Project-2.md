@@ -27,8 +27,4 @@ Your project will be assessed on the following:
   * CONTRIBUTING.md
   * Good examples of the above are here: https://github.com/18F/open-source-policy
 
-## Plan
-Here's my recommendation for building your project:
-1. Start by finding a data set that you think is interesting and has a JSON API.
-2. Think about how you want to display that data (in a table, chart, map, etc.)
-
+The next level would be to add multiple pages using Vue Router (https://router.vuejs.org/en/) or similar.
