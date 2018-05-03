@@ -6,15 +6,15 @@
 **Project 2** focuses on higher-level website constructs:
 * APIs
 * Libraries
-* Responsiveness
+* Professionalism
 
 ## Goal
 The goal of this project is to develop a small website that can be a portfolio item for you that's demonstrable of familiarity with consuming APIs and utilizing modern web development tooling.
 
 ## Requirements
 Your project will be assessed on the following:
-* Technical Correctness (proper use of tags, styles, no JS errors, etc.)
-* Use of a public API
+* Technical correctness (proper use of tags, styles, no JS errors, etc.)
+* Use of a public API (a RESTful JSON API is recommended)
 * Use of existing CSS/JS libraries
   * JavaScript: use a front-end component-based library (e.g. Vue.js or React.js)
   * CSS: use a library to help with user interface styling (e.g. vuetifyjs.com or Twitter Bootstrap)
