@@ -1,6 +1,12 @@
-**Project 1** focused on demonstrating knowledge of low-level web development building blocks ("raw" HTML, CSS, JavaScript).
+**Project 1** focused on low-level "raw" web development building blocks:
+* HTML
+* CSS
+* JavaScript
 
-**Project 2** focuses on utilizing pre-built libraries to help you build useful websites expediently.
+**Project 2** focuses on higher-level website constructs:
+* APIs
+* Libraries
+* Responsiveness
 
 ## Goals
 Foo
