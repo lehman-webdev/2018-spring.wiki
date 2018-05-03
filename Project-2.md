@@ -8,11 +8,17 @@
 * Libraries
 * Responsiveness
 
-## Goals
-Foo
+## Goal
+The goal of this project is to develop a small website that can be a portfolio item for you that's demonstrable of familiarity with consuming APIs and utilizing modern web development tooling.
 
 ## Requirements
-foo
+Your project will be assessed on the following:
+* Technical Correctness (proper use of tags, styles, no JS errors, etc.)
+* Use of a public API
+* Use of existing CSS/JS libraries
+  * JavaScript: use a front-end component-based library (e.g. Vue.js or React.js)
+  * CSS: use a library to help with user interface styling (e.g. vuetifyjs.com or Twitter Bootstrap)
+* Aesthetic of site (does it look professional, is it responsive across devices, etc.)
 
 ## Plan
 Here's my recommendation for building your project:
