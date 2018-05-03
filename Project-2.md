@@ -19,6 +19,13 @@ Your project will be assessed on the following:
   * JavaScript: use a front-end component-based library (e.g. Vue.js or React.js)
   * CSS: use a library to help with user interface styling (e.g. vuetifyjs.com or Twitter Bootstrap)
 * Aesthetic of site (does it look professional, is it responsive across devices, etc.)
+* Add social tags ([OpenGraph](https://developers.facebook.com/docs/sharing/webmasters) and [Twitter](https://developer.twitter.com/en/docs/tweets/optimize-with-cards/guides/getting-started))
+* Add analytics to track user views (e.g. Google Analytics)
+* GitHub project documentation (https://guides.github.com/features/wikis/)
+  * README.md
+  * LICENSE.md
+  * CONTRIBUTING.md
+  * Good examples of the above are here: https://github.com/18F/open-source-policy
 
 ## Plan
 Here's my recommendation for building your project:
