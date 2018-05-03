@@ -9,7 +9,7 @@
 * Professionalism
 
 ## Goal
-The goal of this project is to develop a small website that can be a portfolio item for you that's demonstrable of familiarity with consuming APIs and utilizing modern web development tooling.
+The goal of this project is to develop a small, static website (no database or backend servers) that can be a portfolio item for you that's demonstrable of familiarity with consuming APIs and utilizing modern web development tooling.
 
 ## Requirements
 Your project will be assessed on the following:
